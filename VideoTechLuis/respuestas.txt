@@ -1,0 +1,13 @@
+﻿a) El símbolo - aparece delante de los atributos y el + delante de los métodos. ¿Qué significa cada
+uno en términos de visibilidad?
+
+El símbolo - indica que el atributo o método es privado, lo que significa que solo puede ser accedido dentro de la clase en la que se define. 
+El símbolo + indica que el atributo o método es público, lo que significa que puede ser accedido desde cualquier parte del programa.
+
+
+b) ¿Qué tipo de dato es disponible y que dos valores puede tener?
+Disponible es un tipo de dato booleano (bool) en C#. Puede tener dos valores: true (verdadero) o false (falso). Este tipo de dato se utiliza para representar estados o condiciones que pueden ser verdaderas o falsas.
+
+
+c) Para qué sirve el método ToString() en una clase de C#? 
+devuelve el valor de tus atributos en formato de texto. Es útil para mostrar información sobre un objeto de manera legible, especialmente cuando se imprime o se muestra en la consola
