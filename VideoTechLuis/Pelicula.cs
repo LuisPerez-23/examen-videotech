@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace VideoTechLuis
 {
-    internal class Pelicula
+    public class Pelicula
     {
         private string titulo;
         private string director;

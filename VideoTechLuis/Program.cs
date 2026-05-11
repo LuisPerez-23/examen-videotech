@@ -1,6 +1,6 @@
 ﻿namespace VideoTechLuis
 {
-    internal class Program
+    public class Program
     {
         public static void guardarPelicula(List<Pelicula> peliculas, string ruta){
             
@@ -10,7 +10,7 @@
             {
                 escritor.WriteLine(pelicula.Titulo + ";" + pelicula.Director + ";" + pelicula.Anyo + ";" + pelicula.isDisponible);
             }
-
+            escritor.Close();
         }
        
 
