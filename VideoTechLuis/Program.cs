@@ -3,14 +3,19 @@
     internal class Program
     {
         public static void guardarPelicula(List<Pelicula> peliculas, string ruta){
+            
             StreamWriter escritor = File.CreateText(ruta);
+
             foreach (Pelicula pelicula in peliculas)
             {
-                escritor.WriteLine(pelicula);
+                escritor.WriteLine(pelicula.Titulo + ";" + pelicula.Director + ";" + pelicula.Anyo + ";" + pelicula.isDisponible);
             }
 
         }
-        
+       
+
+          
+
         static void Main(string[] args)
         {
             List<Pelicula> peliculas = new List<Pelicula>();
@@ -39,14 +44,14 @@
                 
 
             }
-            
+
             string ruta = "D:\\Escritorio\\Progresa\\ENTORNOS DE DESARROLLO\\peliculas.txt";
+
+
+
+            guardarPelicula(peliculas, ruta);
+            Console.WriteLine("Películas guardadas correctamente.");
             
-            foreach (Pelicula pelicula in peliculas)
-            {
-                guardarPelicula(peliculas, ruta);
-                Console.WriteLine("Películas guardadas correctamente.");
-            }
 
             DateTime fechaActual = DateTime.Now;
             Console.WriteLine($"La fecha actual es: {fechaActual.ToShortDateString()}");

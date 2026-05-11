@@ -24,7 +24,7 @@ namespace VideoTechLuis
         public string Titulo { get => titulo; }
         public string Director { get => director; }
         public int Anyo { get => anyo; }
-        public bool Disponible { get => disponible; }
+        public bool isDisponible { get => disponible; }
         public override string ToString()
         {
             return $" {titulo} - {director}({anyo})";
