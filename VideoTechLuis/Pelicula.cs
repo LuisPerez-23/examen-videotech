@@ -27,7 +27,7 @@ namespace VideoTechLuis
         public bool Disponible { get => disponible; }
         public override string ToString()
         {
-            return $" {titulo} - {director} ({anyo})";
+            return $" {titulo} - {director}({anyo})";
         }
     }
 }
